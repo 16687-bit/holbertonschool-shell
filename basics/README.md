@@ -13,3 +13,7 @@
 - 12-file_type: runs file /tmp/iamafile
 - 13-symbolic_link: runs ln -s /bin/ls __ls__
 - 14-copy_html: runs cp -u *.html ..
+- 15-lets_move: runs mv [[:upper:]]* /tmp/u
+- 16-clean_emacs: runs rm *~
+- 17-tree: runs mkdir -p welcome/to/school
+- 18-commas: runs ls -amp
