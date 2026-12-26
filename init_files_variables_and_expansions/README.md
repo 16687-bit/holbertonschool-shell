@@ -13,3 +13,4 @@
 - 11-binary_to_decimal: runs echo $((2#$BINARY))
 - 12-combinations: runs printf "%s\n" {a..z}{a..z} | grep -v oo
 - 13-print_float: runs printf "%.2f\n" "$NUM"
+- 14-decimal_to_hexadecimal: prints DECIMAL in base 16
