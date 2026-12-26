@@ -1,0 +1,15 @@
+# Shell, init files, variables and expansions
+- 0-alias: runs alias ls="rm -f *"
+- 1-hello_you: runs echo "hello $USER"
+- 2-path: runs export PATH="$PATH:/action"
+- 3-paths: runs echo "$PATH" | tr ":" "\n" | wc -l
+- 4-global_variables: runs printenv
+- 5-local_variables: runs set
+- 6-create_local_variable: runs BEST="School"
+- 7-create_global_variable: runs export BEST="School"
+- 8-true_knowledge: runs echo $((128 + TRUEKNOWLEDGE))
+- 9-divide_and_rule: runs echo $((POWER / DIVIDE))
+- 10-love_exponent_breath: runs echo $((BREATH ** LOVE))
+- 11-binary_to_decimal: runs echo $((2#$BINARY))
+- 12-combinations: runs printf "%s\n" {a..z}{a..z} | grep -v oo
+- 13-print_float: runs printf "%.2f\n" "$NUM"
