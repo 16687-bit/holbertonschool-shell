@@ -1,0 +1,18 @@
+# Shell permissions
+- 0-iam_betty: runs su betty
+- 1-who_am_i: runs whoami
+- 2-groups: runs groups
+- 3-new_owner: runs chown betty hello
+- 4-empty: runs touch hello
+- 5-execute: runs chmod u+x hello
+- 6-multiple_permissions: runs chmod ug+x,o+r hello
+- 7-everybody: runs chmod a+x hello
+- 8-James_Bond: runs chmod 007 hello
+- 9-John_Doe: runs chmod 753 hello
+- 10-mirror_permissions: runs chmod --reference=olleh hello
+- 11-directories_permissions: runs chmod a+x */
+- 12-directory_permissions: runs mkdir -m 751 my_dir
+- 13-change_group: runs chgrp school hello
+- 14-change_owner_and_group: runs chown vincent:staff *
+- 15-symbolic_link_permissions: runs chown -h vincent:staff _hello
+- 16-if_only: runs chown --from=guillaume betty hello
