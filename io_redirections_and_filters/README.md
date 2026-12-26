@@ -1,0 +1,24 @@
+# Shell, I/O redirections and filters
+- 0-hello_world: runs echo "Hello, World"
+- 1-confused_smiley: runs echo "\"(Ôo)'"
+- 2-hellofile: runs cat /etc/passwd
+- 3-twofiles: runs cat /etc/passwd /etc/hosts
+- 4-lastlines: runs tail /etc/passwd
+- 5-firstlines: runs head /etc/passwd
+- 6-third_line: runs head -n 3 iacta | tail -n 1
+- 7-file: creates a file with special characters in its name
+- 8-cwd_state: runs ls -la > ls_cwd_content
+- 9-duplicate_last_line: runs tail -n 1 iacta >> iacta
+- 10-no_more_js: runs find . -type f -name "*.js" -delete
+- 11-directories: runs find . -mindepth 1 -type d | wc -l
+- 12-newest_files: runs ls -1t | head -n 10
+- 13-unique: runs sort | uniq -u
+- 14-findthatword: runs grep root /etc/passwd
+- 15-countthatword: runs grep -c bin /etc/passwd
+- 16-whatsnext: runs grep -A 3 root /etc/passwd
+- 17-hidethisword: runs grep -v bin /etc/passwd
+- 18-letteronly: runs grep "^[[:alpha:]]" /etc/ssh/sshd_config
+- 19-AZ: runs tr Ac Ze
+- 20-hiago: runs tr -d cC
+- 21-reverse: runs rev
+- 22-users_and_homes: runs cut -d: -f1,6 /etc/passwd | sort
