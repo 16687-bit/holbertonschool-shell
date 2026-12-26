@@ -1,1 +1,15 @@
 # Shell basics: 0 prints the current directory
+- 1-listit: runs ls
+- 2-bring_me_home: runs cd ~
+- 3-listfiles: runs ls -l
+- 4-listmorefiles: runs ls -la
+- 5-listfilesdigitonly: runs ls -lan
+- 6-firstdirectory: runs mkdir /tmp/my_first_directory
+- 7-movethatfile: runs mv /tmp/betty /tmp/my_first_directory
+- 8-firstdelete: runs rm /tmp/my_first_directory/betty
+- 9-firstdirdeletion: runs rmdir /tmp/my_first_directory
+- 10-back: runs cd -
+- 11-lists: runs ls -la . .. /boot
+- 12-file_type: runs file /tmp/iamafile
+- 13-symbolic_link: runs ln -s /bin/ls __ls__
+- 14-copy_html: runs cp -u *.html ..
