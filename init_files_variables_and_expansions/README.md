@@ -2,7 +2,7 @@
 - 0-alias: runs alias ls="rm -f *"
 - 1-hello_you: runs echo "hello $USER"
 - 2-path: runs export PATH="$PATH:/action"
-- 3-paths: runs echo "$PATH" | tr ":" "\n" | wc -l
+- 3-paths: runs echo "$PATH" | tr ":" "\n" | grep -c .
 - 4-global_variables: runs printenv
 - 5-local_variables: runs set
 - 6-create_local_variable: runs BEST="School"
