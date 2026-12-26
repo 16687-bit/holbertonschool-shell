@@ -15,4 +15,4 @@
 - 13-change_group: runs chgrp school hello
 - 14-change_owner_and_group: runs chown vincent:staff *
 - 15-symbolic_link_permissions: runs chown -h vincent:staff _hello
-- 16-if_only: runs chown --from=guillaume betty hello
+- 16-if_only: runs chown --from=guillaume vincent hello
